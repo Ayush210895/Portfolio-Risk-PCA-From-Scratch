@@ -1,0 +1,8 @@
+[project]
+name = "portfolio-risk-pca-from-scratch"
+version = "0.1.0"
+description = "Portfolio risk decomposition and PCA implemented from scratch."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
